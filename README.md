@@ -3,9 +3,6 @@
 <h3 align="center">Software Developer | Always Learning | Web Apps Builder & Problem Solver</h3>
 
 <p align="center">
-  <a href="https://azer-mocha.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-azer--mocha.vercel.app-blue?style=flat&logo=vercel" alt="portfolio" />
-  </a>
   <a href="mailto:azerfarhat6@gmail.com">
     <img src="https://img.shields.io/badge/Email-azerfarhat6%40gmail.com-red?style=flat&logo=gmail" alt="email" />
   </a>
