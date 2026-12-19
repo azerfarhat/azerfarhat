@@ -17,7 +17,7 @@
 > I never stop learning — right now diving deeper into **Kubernetes & Angular**
 
 ### 👨‍💻 All my projects  
-➡️ [https://azer-mocha.vercel.app/](https://azer-mocha.vercel.app/)
+➡️ [https://azer-farhat.com/]([https://azer-mocha.vercel.app/](https://portfolio-1lwmornwq-azerfarhats-projects.vercel.app/))
 
 ### 🐞 Report bugs or just say hi  
 📧 **azerfarhat6@gmail.com**
